@@ -11,5 +11,5 @@
 
 ## สมาชิกทีม
 
-- itthiriyo (Team Leader)
-"usaneyapon-��Ҫԡ���"
+- itthiriyo (หัวหน้าทีม)
+- usaneyapon (สมาชิกทีม)
