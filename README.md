@@ -11,3 +11,4 @@
 
 ## สมาชิกทีม
 
+- ทดสอบ Branch Protection
