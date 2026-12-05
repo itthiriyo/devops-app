@@ -11,4 +11,5 @@
 
 ## สมาชิกทีม
 
-"usaneyapon-��Ҫԡ���" 
+- itthiriyo (หัวหน้าทีม)
+- usaneyapon (สมาชิกทีม)
